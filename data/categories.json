@@ -1,0 +1,198 @@
+[
+  {
+    "id": "imennye",
+    "title": "Именные принты",
+    "priority": 120,
+    "count": 920,
+    "totalWithSecondary": 920
+  },
+  {
+    "id": "novogodnie",
+    "title": "Новогодняя коллекция",
+    "priority": 115,
+    "count": 219,
+    "totalWithSecondary": 353
+  },
+  {
+    "id": "detskie",
+    "title": "Детские принты",
+    "priority": 110,
+    "count": 348,
+    "totalWithSecondary": 707
+  },
+  {
+    "id": "pop-kultura",
+    "title": "Поп-культура / игры / аниме",
+    "priority": 105,
+    "count": 61,
+    "totalWithSecondary": 136
+  },
+  {
+    "id": "semya",
+    "title": "Семья",
+    "priority": 100,
+    "count": 129,
+    "totalWithSecondary": 209
+  },
+  {
+    "id": "armiya-23-fevralya",
+    "title": "Армия и 23 февраля",
+    "priority": 95,
+    "count": 0,
+    "totalWithSecondary": 59
+  },
+  {
+    "id": "sssr",
+    "title": "СССР и ностальгия",
+    "priority": 90,
+    "count": 11,
+    "totalWithSecondary": 11
+  },
+  {
+    "id": "yumor",
+    "title": "Юмор и мемы",
+    "priority": 85,
+    "count": 83,
+    "totalWithSecondary": 84
+  },
+  {
+    "id": "zhivotnye",
+    "title": "Животные",
+    "priority": 80,
+    "count": 27,
+    "totalWithSecondary": 49
+  },
+  {
+    "id": "professii",
+    "title": "Профессии",
+    "priority": 75,
+    "count": 0,
+    "totalWithSecondary": 0
+  },
+  {
+    "id": "muzyka",
+    "title": "Музыка и артисты",
+    "priority": 70,
+    "count": 103,
+    "totalWithSecondary": 103
+  },
+  {
+    "id": "kino-serialy",
+    "title": "Кино и сериалы",
+    "priority": 68,
+    "count": 0,
+    "totalWithSecondary": 12
+  },
+  {
+    "id": "goroda-strany",
+    "title": "Города, страны и флаги",
+    "priority": 66,
+    "count": 15,
+    "totalWithSecondary": 15
+  },
+  {
+    "id": "kompanii",
+    "title": "Компании и организации",
+    "priority": 65,
+    "count": 43,
+    "totalWithSecondary": 44
+  },
+  {
+    "id": "eda",
+    "title": "Еда и напитки",
+    "priority": 57,
+    "count": 14,
+    "totalWithSecondary": 14
+  },
+  {
+    "id": "priroda",
+    "title": "Цветы и природа",
+    "priority": 55,
+    "count": 2,
+    "totalWithSecondary": 2
+  },
+  {
+    "id": "gadzhety",
+    "title": "Гаджеты и технологии",
+    "priority": 53,
+    "count": 6,
+    "totalWithSecondary": 6
+  },
+  {
+    "id": "den-rozhdeniya",
+    "title": "День рождения",
+    "priority": 64,
+    "count": 78,
+    "totalWithSecondary": 83
+  },
+  {
+    "id": "8-marta",
+    "title": "8 марта",
+    "priority": 63,
+    "count": 13,
+    "totalWithSecondary": 13
+  },
+  {
+    "id": "god-rozhdeniya",
+    "title": "Год рождения",
+    "priority": 61,
+    "count": 2,
+    "totalWithSecondary": 79
+  },
+  {
+    "id": "9-maya",
+    "title": "9 мая",
+    "priority": 62,
+    "count": 17,
+    "totalWithSecondary": 30
+  },
+  {
+    "id": "zodiak",
+    "title": "Знаки зодиака",
+    "priority": 60,
+    "count": 0,
+    "totalWithSecondary": 4
+  },
+  {
+    "id": "avto-moto",
+    "title": "Авто и мото",
+    "priority": 58,
+    "count": 2,
+    "totalWithSecondary": 2
+  },
+  {
+    "id": "sport",
+    "title": "Спорт",
+    "priority": 56,
+    "count": 18,
+    "totalWithSecondary": 32
+  },
+  {
+    "id": "rybalka-ohota",
+    "title": "Рыбалка, охота и дача",
+    "priority": 54,
+    "count": 10,
+    "totalWithSecondary": 10
+  },
+  {
+    "id": "streetwear",
+    "title": "Бренды и стритвир",
+    "priority": 52,
+    "count": 107,
+    "totalWithSecondary": 144
+  },
+  {
+    "id": "vypusknoy",
+    "title": "Выпускной и школа",
+    "priority": 50,
+    "count": 0,
+    "totalWithSecondary": 1
+  },
+  {
+    "id": "vse",
+    "title": "Все дизайны",
+    "priority": 0,
+    "count": 86,
+    "totalWithSecondary": 86
+  }
+]
